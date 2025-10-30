@@ -1,3 +1,12 @@
+# Current Flow
+
+1. All new work should be done in a new feature branch either in this repo or in a contributor's personal fork of this repo.
+1. When ready, the contributor should submit a PR from their feature branch (either in this repo or their fork) to the `master` branch, which then must pass all checks
+1. Another user should either approve the PR, reject the PR, or request changes
+1. Then, if the PR was approved, a Cloud Railway team member should merge the PR
+
+## Legacy Flow
+
 1. All new work should be done in a new feature branch either in this repo or in a contributor's personal fork of this repo.
 1. When ready, the contributor should submit a PR from their feature branch (either in this repo or their fork) to the `develop` branch, which then must pass all checks
 1. Another user should either approve the PR, reject the PR, or request changes
